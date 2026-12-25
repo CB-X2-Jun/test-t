@@ -7,10 +7,10 @@
     "country": "ZW",
     "country_cn": "津巴布韦",
     "anonymity": "h",
-    "success": 977,
-    "total": 1158,
-    "latency": 338,
-    "last_check": 1798173917
+    "success": 978,
+    "total": 1159,
+    "latency": 234,
+    "last_check": 1798203972
   },
   {
     "id": "http_175.139.233.79_80",
@@ -20,10 +20,10 @@
     "country": "MY",
     "country_cn": "马来西亚",
     "anonymity": "a",
-    "success": 764,
-    "total": 1158,
-    "latency": 267,
-    "last_check": 1798173917
+    "success": 765,
+    "total": 1159,
+    "latency": 279,
+    "last_check": 1798203972
   },
   {
     "id": "http_34.81.160.132_80",
@@ -33,10 +33,10 @@
     "country": "TW",
     "country_cn": "台湾",
     "anonymity": "h",
-    "success": 923,
-    "total": 1157,
-    "latency": 136,
-    "last_check": 1798173917
+    "success": 924,
+    "total": 1158,
+    "latency": 182,
+    "last_check": 1798203972
   },
   {
     "id": "http_114.111.151.41_80",
@@ -46,10 +46,23 @@
     "country": "AU",
     "country_cn": "澳大利亚",
     "anonymity": "h",
-    "success": 876,
-    "total": 1143,
-    "latency": 2253,
-    "last_check": 1798173917
+    "success": 877,
+    "total": 1144,
+    "latency": 207,
+    "last_check": 1798203972
+  },
+  {
+    "id": "http_104.128.228.69_8118",
+    "ip": "104.128.228.69",
+    "port": 8118,
+    "protocol": "http",
+    "country": "US",
+    "country_cn": "美国",
+    "anonymity": "a",
+    "success": 296,
+    "total": 1144,
+    "latency": 7230,
+    "last_check": 1798203972
   },
   {
     "id": "http_185.135.69.34_80",
@@ -59,10 +72,10 @@
     "country": "IQ",
     "country_cn": "伊拉克",
     "anonymity": "x",
-    "success": 1084,
-    "total": 1143,
-    "latency": 271,
-    "last_check": 1798173917
+    "success": 1085,
+    "total": 1144,
+    "latency": 205,
+    "last_check": 1798203972
   },
   {
     "id": "http_196.1.93.10_80",
@@ -72,10 +85,10 @@
     "country": "SN",
     "country_cn": "塞内加尔",
     "anonymity": "h",
-    "success": 909,
-    "total": 1143,
-    "latency": 209,
-    "last_check": 1798173917
+    "success": 910,
+    "total": 1144,
+    "latency": 149,
+    "last_check": 1798203972
   },
   {
     "id": "http_143.42.66.91_80",
@@ -85,10 +98,10 @@
     "country": "SG",
     "country_cn": "新加坡",
     "anonymity": "h",
-    "success": 1118,
-    "total": 1143,
-    "latency": 175,
-    "last_check": 1798173917
+    "success": 1119,
+    "total": 1144,
+    "latency": 219,
+    "last_check": 1798203972
   },
   {
     "id": "http_41.220.16.218_80",
@@ -98,10 +111,10 @@
     "country": "ZW",
     "country_cn": "津巴布韦",
     "anonymity": "h",
-    "success": 971,
-    "total": 1143,
-    "latency": 326,
-    "last_check": 1798173917
+    "success": 972,
+    "total": 1144,
+    "latency": 234,
+    "last_check": 1798203972
   },
   {
     "id": "http_8.219.229.53_8081",
@@ -111,10 +124,10 @@
     "country": "SG",
     "country_cn": "新加坡",
     "anonymity": "a",
-    "success": 1134,
-    "total": 1140,
-    "latency": 174,
-    "last_check": 1798173917
+    "success": 1135,
+    "total": 1141,
+    "latency": 220,
+    "last_check": 1798203972
   },
   {
     "id": "http_37.187.74.125_80",
@@ -124,10 +137,10 @@
     "country": "FR",
     "country_cn": "法国",
     "anonymity": "h",
-    "success": 901,
-    "total": 1140,
-    "latency": 156,
-    "last_check": 1798173917
+    "success": 902,
+    "total": 1141,
+    "latency": 88,
+    "last_check": 1798203972
   },
   {
     "id": "http_185.235.16.12_80",
@@ -137,10 +150,10 @@
     "country": "SY",
     "country_cn": "叙利亚",
     "anonymity": "x",
-    "success": 1100,
-    "total": 1104,
-    "latency": 202,
-    "last_check": 1798173917
+    "success": 1101,
+    "total": 1105,
+    "latency": 137,
+    "last_check": 1798203972
   },
   {
     "id": "http_175.139.233.76_80",
@@ -150,10 +163,10 @@
     "country": "MY",
     "country_cn": "马来西亚",
     "anonymity": "a",
-    "success": 595,
-    "total": 890,
-    "latency": 876,
-    "last_check": 1798173917
+    "success": 596,
+    "total": 891,
+    "latency": 264,
+    "last_check": 1798203972
   },
   {
     "id": "http_141.98.153.86_80",
@@ -163,10 +176,10 @@
     "country": "DE",
     "country_cn": "德国",
     "anonymity": "h",
-    "success": 731,
-    "total": 890,
-    "latency": 185,
-    "last_check": 1798173917
+    "success": 732,
+    "total": 891,
+    "latency": 93,
+    "last_check": 1798203972
   },
   {
     "id": "http_162.240.19.30_80",
@@ -176,10 +189,10 @@
     "country": "US",
     "country_cn": "美国",
     "anonymity": "h",
-    "success": 664,
-    "total": 890,
-    "latency": 74,
-    "last_check": 1798173917
+    "success": 665,
+    "total": 891,
+    "latency": 7251,
+    "last_check": 1798203972
   },
   {
     "id": "http_95.66.138.21_8880",
@@ -189,10 +202,10 @@
     "country": "RU",
     "country_cn": "俄罗斯",
     "anonymity": "a",
-    "success": 831,
-    "total": 887,
-    "latency": 183,
-    "last_check": 1798173917
+    "success": 832,
+    "total": 888,
+    "latency": 140,
+    "last_check": 1798203972
   },
   {
     "id": "http_176.126.164.213_80",
@@ -202,10 +215,10 @@
     "country": "KG",
     "country_cn": "吉尔吉斯斯坦",
     "anonymity": "h",
-    "success": 127,
-    "total": 887,
-    "latency": 217,
-    "last_check": 1798173917
+    "success": 128,
+    "total": 888,
+    "latency": 175,
+    "last_check": 1798203972
   },
   {
     "id": "http_47.91.65.23_3128",
@@ -215,10 +228,10 @@
     "country": "DE",
     "country_cn": "德国",
     "anonymity": "x",
-    "success": 856,
-    "total": 887,
-    "latency": 162,
-    "last_check": 1798173917
+    "success": 857,
+    "total": 888,
+    "latency": 89,
+    "last_check": 1798203972
   },
   {
     "id": "http_178.140.3.161_5678",
@@ -228,10 +241,10 @@
     "country": "RU",
     "country_cn": "俄罗斯",
     "anonymity": "a",
-    "success": 835,
-    "total": 887,
-    "latency": 201,
-    "last_check": 1798173917
+    "success": 836,
+    "total": 888,
+    "latency": 1192,
+    "last_check": 1798203972
   },
   {
     "id": "http_89.188.242.243_80",
@@ -241,10 +254,10 @@
     "country": "RU",
     "country_cn": "俄罗斯",
     "anonymity": "a",
-    "success": 820,
-    "total": 887,
-    "latency": 303,
-    "last_check": 1798173917
+    "success": 821,
+    "total": 888,
+    "latency": 3352,
+    "last_check": 1798203972
   },
   {
     "id": "http_203.19.38.114_1080",
@@ -254,10 +267,10 @@
     "country": "HK",
     "country_cn": "香港",
     "anonymity": "h",
-    "success": 886,
-    "total": 887,
-    "latency": 178,
-    "last_check": 1798173917
+    "success": 887,
+    "total": 888,
+    "latency": 227,
+    "last_check": 1798203972
   },
   {
     "id": "http_101.132.222.120_80",
@@ -267,10 +280,10 @@
     "country": "CN",
     "country_cn": "中国",
     "anonymity": "h",
-    "success": 877,
-    "total": 880,
-    "latency": 200,
-    "last_check": 1798173917
+    "success": 878,
+    "total": 881,
+    "latency": 233,
+    "last_check": 1798203972
   },
   {
     "id": "http_103.65.237.92_5678",
@@ -280,10 +293,10 @@
     "country": "ID",
     "country_cn": "印度尼西亚",
     "anonymity": "h",
-    "success": 871,
-    "total": 880,
-    "latency": 199,
-    "last_check": 1798173917
+    "success": 872,
+    "total": 881,
+    "latency": 234,
+    "last_check": 1798203972
   },
   {
     "id": "http_115.127.31.66_8080",
@@ -293,10 +306,10 @@
     "country": "BD",
     "country_cn": "孟加拉国",
     "anonymity": "a",
-    "success": 723,
-    "total": 880,
-    "latency": 273,
-    "last_check": 1798173917
+    "success": 724,
+    "total": 881,
+    "latency": 282,
+    "last_check": 1798203972
   },
   {
     "id": "http_41.184.92.219_80",
@@ -306,10 +319,10 @@
     "country": "NG",
     "country_cn": "尼日利亚",
     "anonymity": "a",
-    "success": 665,
-    "total": 880,
-    "latency": 252,
-    "last_check": 1798173917
+    "success": 666,
+    "total": 881,
+    "latency": 192,
+    "last_check": 1798203972
   },
   {
     "id": "http_196.1.97.198_80",
@@ -319,10 +332,10 @@
     "country": "SN",
     "country_cn": "塞内加尔",
     "anonymity": "h",
-    "success": 691,
-    "total": 880,
-    "latency": 208,
-    "last_check": 1798173917
+    "success": 692,
+    "total": 881,
+    "latency": 1160,
+    "last_check": 1798203972
   },
   {
     "id": "http_196.223.129.21_80",
@@ -332,9 +345,9 @@
     "country": "ZA",
     "country_cn": "南非",
     "anonymity": "h",
-    "success": 624,
-    "total": 880,
-    "latency": 288,
-    "last_check": 1798173917
+    "success": 625,
+    "total": 881,
+    "latency": 199,
+    "last_check": 1798203972
   }
 ]
